@@ -26,6 +26,12 @@ hl.define_submap("global", function()
     -- panel de cambio de wallpaper
     hl.bind("SUPER + ALT + W", hl.dsp.exec_cmd("~/.config/rofi/scripts/wallpaper.sh"))
 
+    -- Atajos alternativos con teclado (útil si tu laptop/teclado requiere Fn)
+    hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("playerctl play-pause"))
+    hl.bind("XF86AudioNext", hl.dsp.exec_cmd("playerctl next"))
+    hl.bind("XF86AudioPrev",  hl.dsp.exec_cmd("playerctl previous"))
+    hl.bind("XF86AudioStop", hl.dsp.exec_cmd("playerctl pause"))
+
     -- mutear microfono con notificacion de estado
     hl.bind("XF86AudioMicMute", function()
 	hl.dispatch(hl.dsp.exec_cmd([[
