@@ -1,7 +1,7 @@
 @import "color.css";
 
 /* ── Definición de Colores con Alpha Fijo/Personalizado ── */
-@define-color background               alpha(@rgb_surface, 0.10);
+@define-color background               alpha(@rgb_surface, 0.1);
 @define-color text                     alpha(@rgb_on_surface, 1.0);
 @define-color mycolor                  alpha(@rgb_primary, 1.0);
 

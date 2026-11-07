@@ -46,3 +46,24 @@ set -gx PATH "/home/glimp/.local/bin" $PATH
 # bun
 set --export BUN_INSTALL "$HOME/.bun"
 set --export PATH $BUN_INSTALL/bin $PATH
+
+# >>> conda initialize >>>
+# !! Contents within this block are managed by 'conda init' !!
+if test -f /home/glimp/miniforge3/bin/conda
+    eval /home/glimp/miniforge3/bin/conda "shell.fish" "hook" $argv | source
+else
+    if test -f "/home/glimp/miniforge3/etc/fish/conf.d/conda.fish"
+        . "/home/glimp/miniforge3/etc/fish/conf.d/conda.fish"
+    else
+        set -x PATH "/home/glimp/miniforge3/bin" $PATH
+    end
+end
+# <<< conda initialize <<<
+
+
+# >>> mamba initialize >>>
+# !! Contents within this block are managed by 'mamba shell init' !!
+set -gx MAMBA_EXE "/home/glimp/miniforge3/bin/mamba"
+set -gx MAMBA_ROOT_PREFIX "/home/glimp/miniforge3"
+$MAMBA_EXE shell hook --shell fish --root-prefix $MAMBA_ROOT_PREFIX | source
+# <<< mamba initialize <<<
