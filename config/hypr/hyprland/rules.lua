@@ -46,7 +46,7 @@ hl.window_rule({ match = { class = "nwg-look" }, center = 1 })
 
 -- Special workspaces
 hl.window_rule({ match = { class = "btop" }, workspace = "special:sysmon" })
-hl.window_rule({ match = { class = "feishin|Spotify|Supersonic|Cider|com.github.th_ch.youtube_music|Plexamp|com-maxrave-simpmusic-MainKt" }, workspace = "special:music" })
+hl.window_rule({ match = { class = "feishin|Spotify|Supersonic|Cider|com.github.th_ch.youtube_music|Plexamp|com-maxrave-simpmusic-MainKt|pear-desktop" }, workspace = "special:music" })
 -- Spotify wayland, it has no class for some reason
 hl.window_rule({ match = { initial_title = "Spotify( Free)?" }, workspace = "special:music" })
 hl.window_rule({ match = { class = "discord|equibop|vesktop|whatsapp" }, workspace = "special:communication" })

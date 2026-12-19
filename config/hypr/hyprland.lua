@@ -19,6 +19,10 @@ _G.vars = require("variables")
 -- ─── Variables de usuario (opcional) ───────────────────
 pcall(require, "hypr-vars")
 
+hl.device({
+    name = "xppen-artist-12-3rd",
+    output = "DP-1",
+})
 
 -- ─── Monitor por defecto ───────────────────────────────
 hl.monitor({ output = "", mode = "preferred", position = "auto", scale = 1.6 })
